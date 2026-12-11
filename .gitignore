@@ -1,0 +1,27 @@
+
+# Private configuration
+.env
+.env.*
+!.env.example
+config/database.php
+
+# Database backups and dumps
+*.sql
+*.sql.gz
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+
+# Dependencies
+/vendor/
