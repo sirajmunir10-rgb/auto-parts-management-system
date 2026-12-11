@@ -110,3 +110,13 @@ Completed — Portfolio Project
 ---
 
 This project was developed as a practical full-stack web development project using PHP and MySQL.
+## Application Screenshots
+
+### Owner Dashboard
+![Owner Dashboard](screenshots/owner-dashboard.png)
+
+### Shopkeeper Dashboard
+![Shopkeeper Dashboard](screenshots/shopkeeper-dashboard.png)
+
+### Sales Management
+![Sales Management](screenshots/sales-page.png)
