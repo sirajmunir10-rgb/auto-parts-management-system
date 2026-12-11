@@ -52,7 +52,6 @@ The Auto Parts Management System helps manage products, inventory, purchases, sa
 
 ```text
 auto-parts-management-system/
-│
 ├── admin/
 ├── assets/
 ├── auth/
@@ -60,7 +59,6 @@ auto-parts-management-system/
 ├── customers/
 ├── includes/
 ├── shopkeeper/
-│
 ├── .gitignore
 └── README.md
 ```
